@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - RenovaTech Filmes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+    <div class="login-container">
+        <h1 class="logo">RenovaTech Filmes</h1>
+        <div class="login-form-wrapper">
+            <form id="login-form">
+                <h2>Login</h2>
+                <input type="email" placeholder="E-mail" required>
+                <input type="password" placeholder="Senha" required>
+                <button type="submit">Entrar</button>
+                <p class="switch-form">Não tem uma conta? <a href="#" id="show-register">Cadastre-se</a></p>
+                <p class="guest-option"><a href="index.html">Entrar como convidado</a></p>
+            </form>
+
+            <form id="register-form" class="hidden">
+                <h2>Cadastro</h2>
+                <input type="text" placeholder="Nome completo" required>
+                <input type="email" placeholder="E-mail" required>
+                <input type="password" placeholder="Senha" required>
+                <button type="submit">Cadastrar</button>
+                <p class="switch-form">Já tem uma conta? <a href="#" id="show-login">Fazer Login</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

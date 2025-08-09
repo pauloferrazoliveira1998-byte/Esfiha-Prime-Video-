@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esfiha Prime Video</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="dark-theme">
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Esfiha Prime Video</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#filmes-novos">Filmes Novos</a></li>
+                    <li><a href="#filmes-passados">Filmes Passados</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <button class="theme-toggle">Trocar Tema</button>
+                <a href="login.html" class="login-btn">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>O Senhor dos Anéis: A Sociedade do Anel</h2>
+                <p>Uma jornada épica para destruir um anel do mal. Acompanhe Frodo em sua missão.</p>
+                <button class="play-btn" data-video-url="URL_DO_VIDEO_AQUI">Assistir Agora</button>
+            </div>
+        </section>
+
+        <section id="filmes-novos" class="movie-section">
+            <div class="container">
+                <h2>Filmes Novos</h2>
+                <div class="movie-list">
+                    <div class="movie-card" data-video-url="https://playerflixapi.com/filme/tt0111161">
+                        <img src="https://br.web.img2.acsta.net/medias/nmedia/18/90/16/48/20083748.jpg" alt="Filme 1">
+                        <h3>Um Sonho de Liberdade</h3>
+                    </div>
+                    <div class="movie-card" data-video-url="https://playerflixapi.com/filme/tt0092638">
+                        <img src="https://image.tmdb.org/t/p/original/tTqPFRq3zKaEdssojDEf5ghGJKI.jpg" alt="Filme 2">
+                        <h3>Benji - O CAÇADOR</h3>
+                    </div>
+                    <div class="movie-card" data-video-url="https://playerflixapi.com/filme/tt15271654">
+                        <img src="https://images.justwatch.com/poster/333109333/s718/juste-ciel.jpg" alt="Filme 2">
+                        <h3>Deus Nos Ajude</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+      
+        <section id="filmes-passados" class="movie-section">
+            <div class="container">
+                <h2>Filmes Passados</h2>
+                <div class="movie-list">
+                    <div class="movie-card" data-video-url="URL_DO_VIDEO_AQUI">
+                        <img src="https://via.placeholder.com/300x450.png?text=Filme+3" alt="Filme 3">
+                        <h3>Título do Filme 3</h3>
+                    </div>
+                    <div class="movie-card" data-video-url="URL_DO_VIDEO_AQUI">
+                        <img src="https://via.placeholder.com/300x450.png?text=Filme+4" alt="Filme 4">
+                        <h3>Título do Filme 4</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contact-section">
+            <div class="container">
+                <h2>Contato</h2>
+                <p>Entre em contato conosco para sugestões ou dúvidas.</p>
+                <form action="#">
+                    <input type="text" placeholder="Seu nome" required>
+                    <input type="email" placeholder="Seu e-mail" required>
+                    <textarea placeholder="Sua mensagem" required></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div id="video-overlay" class="hidden">
+        <div class="video-container">
+            <button class="close-video">X</button>
+            <iframe id="movie-player" src="" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Esfiharia Ferraz. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
